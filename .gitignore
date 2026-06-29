@@ -1,0 +1,26 @@
+# Python Cache
+__pycache__/
+*.py[cod]
+
+# Pytest
+.pytest_cache/
+
+# VS Code
+.vscode/
+
+# Logs
+logs/
+
+# Reports
+reports/
+
+# Screenshots
+screenshots/
+
+# Python Environment
+venv/
+.env
+
+# OS Files
+.DS_Store
+Thumbs.db
